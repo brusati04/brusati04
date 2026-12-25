@@ -1,5 +1,9 @@
-<h1 align="center">Hi, I'm Lorenzo :) </h1>
-<h3 align="center">AI engineer turned Fintech builder: teaching models to read markets, money and people.</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chart-dark.svg">
+    <img src="assets/chart-light.svg" width="840" alt="Lorenzo. I teach models to read markets, money and people. An animated candlestick chart: BSc AI in Pavia, MSc Fintech at USI Lugano today, then simulated paths towards ML on financial data.">
+  </picture>
+</p>
 
 <p align="center">
   🎓 MSc <b>Financial Technology & Computing</b> @ USI Lugano &nbsp;·&nbsp;
@@ -14,6 +18,13 @@
 - I like projects where data meets real human behaviour: elections, sports fandoms, health signals, and next, markets.
 - Based between Lugano 🇨🇭 and Milan - Bergamo 🇮🇹 · Italian & English
 
+
+### Selected projects
+- [capitol-political-tweets-nlp](https://github.com/brusati04/capitol-political-tweets-nlp): natural language processing on political tweets
+- [bluesky-sinner-alcaraz-analysis](https://github.com/brusati04/bluesky-sinner-alcaraz-analysis): network and sentiment analysis of the Sinner vs. Alcaraz rivalry on Bluesky
+- [hotel-reviews-rnn-classifier](https://github.com/brusati04/hotel-reviews-rnn-classifier): an RNN that tells good hotel reviews from bad ones
+- [smoking-prediction-body-signals](https://github.com/brusati04/smoking-prediction-body-signals): predicting smoking from body signals
+- [kivy-cannon-game](https://github.com/brusati04/kivy-cannon-game): a cannon game built from scratch in Python
 
 ### 🛠️ Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
